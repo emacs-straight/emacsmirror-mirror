@@ -18,6 +18,7 @@ abgaben
 abl-mode
 abridge-diff
 abs-mode
+abv
 abyss-theme
 ac-R
 ac-alchemist
@@ -269,6 +270,7 @@ atom-one-dark-theme
 atomic-chrome
 atomizer
 attrap
+au-themes
 auctex
 auctex-cluttex
 auctex-cont-latexmk
@@ -1575,6 +1577,7 @@ eff
 efinger
 efire
 efrit
+efzf
 eg
 egalgo
 egg
@@ -1582,7 +1585,6 @@ egg-timer
 egison-mode
 egit
 eglot-inactive-regions
-eglot-java
 eglot-jl
 eglot-luau
 eglot-python-preset
@@ -1591,6 +1593,7 @@ eglot-tempel
 eglot-typescript-preset
 eglotx
 ego
+ei-interface
 eide
 eimap
 eimp
@@ -1839,6 +1842,7 @@ ert-async
 ert-buffer-report
 ert-expectations
 ert-extras
+ert-gwt
 ert-junit
 ert-modeline
 ert-results
@@ -3845,6 +3849,7 @@ mac-ime
 mac-pseudo-daemon
 maces-game
 macher
+macos-notifications
 macports
 macro-math
 macros-plus
@@ -4144,7 +4149,6 @@ moonbit-ts-mode
 moonscript
 morganey-mode
 morgentau-theme
-morlock
 morrowind-theme
 mos-mode
 mosey
@@ -7071,6 +7075,7 @@ yara-mode
 yard-mode
 yari
 yarn-mode
+yas-autoinsert
 yascroll
 yasnippet
 yasnippet-capf
