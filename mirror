@@ -1298,6 +1298,7 @@ digitalocean-helm
 dilbert
 dim
 dim-autoload
+dim-line-numbers
 diminish
 diminish-buffer
 dimmer
@@ -1349,6 +1350,7 @@ dired-video-thumbnail
 dired-view
 dired-view-data
 dired-xattr
+dired-z
 diredc
 diredfd
 diredfl
@@ -1801,6 +1803,7 @@ epresent
 eproject
 eproject-peepopen
 eprolog
+epub-reader
 epx
 epydoc
 equake
@@ -2010,6 +2013,8 @@ ewm
 ewmctrl
 eww-lnum
 exato
+exc
+excali-mode
 excorporate
 exec-in-buffer
 exec-path-from-shell
@@ -3832,6 +3837,7 @@ lsp-ui
 lte
 ltsv
 luarocks
+lucide-toolbar
 lumos-mode
 lurk-mode
 lush-theme
@@ -3858,8 +3864,10 @@ macrostep-geiser
 madhat2r-theme
 mag-menu
 magent
+magento-cache-clean
 magic-filetype
 magic-latex-buffer
+magicalii-mode
 magik-mode
 magit
 magit-annex
@@ -3871,6 +3879,7 @@ magit-filenotify
 magit-find-file
 magit-gerrit
 magit-gh
+magit-gha-badge
 magit-git-toolbelt
 magit-gitflow
 magit-gitlab
@@ -3985,6 +3994,7 @@ mc-extras
 mcp
 mcp-server-lib
 mct
+md-mode
 md-readme
 md-ts-mode
 md4rd
@@ -4208,6 +4218,7 @@ multi
 multi-column-mode
 multi-compile
 multi-line
+multi-magit
 multi-mode
 multi-project
 multi-run
@@ -4738,6 +4749,7 @@ org-notify
 org-numbering
 org-octopress
 org-onenote
+org-other-agenda
 org-outline-numbering
 org-outlook
 org-page
@@ -4786,6 +4798,7 @@ org-roam-stats
 org-roam-timeline
 org-roam-timestamps
 org-roam-ui
+org-roam-viz
 org-ros
 org-rtm
 org-runbook
@@ -4816,6 +4829,7 @@ org-table-comment
 org-table-highlight
 org-table-jb-extras
 org-table-sticky-header
+org-table-widget
 org-tag-beautify
 org-tag-cloud
 org-tag-tree
@@ -6248,6 +6262,7 @@ sunrise-commander
 sunshine
 suomalainen-kalenteri
 super-save
+superchat
 supersonic
 supertag
 surround
