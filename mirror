@@ -1749,6 +1749,7 @@ ember-yasnippets
 embrace
 emc
 emcp
+emeld
 ement
 emir
 emmet-mode
@@ -5804,7 +5805,6 @@ scratch-palette
 scratch-plus
 scratch-pop
 scratches
-screensend
 screenshot
 scribble-mode
 scrobble
@@ -6417,6 +6417,7 @@ term-cmd
 term-manager
 term-run
 termbright-theme
+terminal-colors
 terminal-here
 terminal-notifier
 terminal-toggle
