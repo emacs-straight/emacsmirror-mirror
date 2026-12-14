@@ -710,6 +710,7 @@ chinese-wbim
 chinese-word-at-point
 chinese-yasdcv
 chip8
+chirp
 chocolate-theme
 choice-program
 chordpro-mode
@@ -1229,6 +1230,7 @@ deno-fmt
 deno-ts-mode
 denote
 denote-agenda
+denote-data
 denote-explore
 denote-journal
 denote-journal-capture
@@ -1512,7 +1514,6 @@ earthfile-mode
 eask
 eask-mode
 easky
-easy-after-load
 easy-escape
 easy-highlight
 easy-hugo
@@ -1720,6 +1721,7 @@ elscreen-fr
 elscreen-multi-term
 elscreen-separate-buffer-list
 elscreen-tab
+elspell
 elsqlite
 eltex
 elune-theme
@@ -3524,6 +3526,7 @@ key-assist
 key-cast
 key-chord
 key-combo
+key-game
 key-intercept
 key-leap
 key-quiz
@@ -3878,6 +3881,7 @@ magit-delta
 magit-diff-flycheck
 magit-filenotify
 magit-find-file
+magit-flow
 magit-gerrit
 magit-gh
 magit-gha-badge
@@ -4581,6 +4585,7 @@ open-junk-file
 open-related-file
 opencc
 opencl-c-mode
+opencode
 opener
 openfoam
 openssl-cipher
@@ -5490,7 +5495,6 @@ quick-peek
 quick-sdcv
 quick-shell-keybind
 quickfix-mode
-quickref
 quickrun
 quiet
 quilt
@@ -5530,7 +5534,6 @@ rbit
 rbs-mode
 rbt
 rbtagger
-rc-mode
 rcfiles
 rcirc-alertify
 rcirc-color

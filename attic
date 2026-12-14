@@ -454,6 +454,7 @@ e-blog
 e-other-window
 e2wm-R
 eap
+easy-after-load
 easy-find
 easy-lentic
 ebackup
@@ -1608,6 +1609,7 @@ queue-mail
 quick-preview
 quick-task
 quick-yes
+quickref
 quotes
 rails
 rain
@@ -1618,6 +1620,7 @@ random-idle-quote
 random-quote
 randomsig
 rays
+rc-mode
 rcirc-alert
 rcirc-dbus
 rcirc-late-fix
