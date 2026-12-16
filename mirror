@@ -69,6 +69,7 @@ acme-mouse
 acme-theme
 acp
 act-mode
+action-proxy
 actionscript-mode
 activator
 activities
@@ -859,6 +860,7 @@ combobulate
 comby
 come-fly
 comet-trail
+comic-reader
 comicscript
 comint-histories
 comint-hyperlink
@@ -1655,6 +1657,7 @@ elf-mode
 elfeed
 elfeed-ai
 elfeed-autotag
+elfeed-color
 elfeed-curate
 elfeed-dashboard
 elfeed-goodies
@@ -2755,6 +2758,7 @@ grep-plus
 grep-a-lot
 grey-paper-theme
 greymatters-theme
+grid-select
 griffin
 grip-mode
 grizzl
@@ -2767,6 +2771,9 @@ gruber-darker-theme
 grugru
 grunt
 gruvbox-theme
+gs-buf
+gs-fun
+gs-rrepo
 gscholar-bibtex
 gsettings
 gsnip
@@ -4000,6 +4007,7 @@ mcp
 mcp-server-lib
 mct
 md-mode
+md-org
 md-readme
 md-ts-mode
 md4rd
@@ -5025,6 +5033,7 @@ pandoc
 pandoc-mode
 pangu-spacing
 paperless
+paravent
 parchment-theme
 paredit
 paredit-c
@@ -5112,6 +5121,7 @@ persp-fr
 persp-mode
 persp-mode-projectile-bridge
 persp-projectile
+persp-topics
 perspective
 perspective-exwm
 perspective-project-bridge
@@ -5711,6 +5721,10 @@ roy-mode
 royal-hemlock-theme
 rpm-spec-mode
 rpn-calc
+rrepo
+rrepo-elp
+rrepo-fj
+rrepo-pt
 rspec-mode
 rsync-mode
 rt-liberation
@@ -5809,6 +5823,7 @@ scratch-plus
 scratch-pop
 scratches
 screenshot
+screenshot-capture
 scribble-mode
 scrobble
 scroll-on-drag
