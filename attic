@@ -229,6 +229,7 @@ cg-mode
 change-html-head-tail
 change-mode
 changelog-url
+char-menu
 chasen
 checkdoc-keywords
 cheezburger
@@ -356,6 +357,7 @@ cycle-mini
 cygstart
 cygwin-link
 cygwin-terminal-clipboard
+cyphejor
 czscm
 d-insert-assert
 d-insert-import
@@ -687,6 +689,7 @@ flycheck-ensime
 flycheck-gometalinter
 flycheck-julia
 flycheck-mix
+flycheck-mmark
 flycheck-pact
 flycheck-purescript
 flycheck-rebar3
@@ -2202,6 +2205,8 @@ zeitgeist
 zel
 zendmd-comint
 zenirc
+ziggy-mode
+zine-mode
 zone-matrix
 zossima
 zprint-format

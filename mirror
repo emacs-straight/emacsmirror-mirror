@@ -235,6 +235,7 @@ artbollocks-mode
 arview
 arxiv-citation
 arxiv-mode
+as-org
 ascii
 ascii-art-to-unicode
 ascii-table
@@ -686,7 +687,6 @@ champagne
 change-inner
 chaos-mode
 chapel-mode
-char-menu
 charmap
 chatgpt-shell
 chatu
@@ -974,6 +974,7 @@ consult-git-log-grep
 consult-hatena-bookmark
 consult-hn
 consult-hoogle
+consult-jj
 consult-ls-git
 consult-lsp
 consult-magit
@@ -1137,7 +1138,6 @@ cycle-quotes
 cycle-resize
 cycle-themes
 cygwin-mount
-cyphejor
 cypher-mode
 cypher-ts-mode
 cython-mode
@@ -2260,7 +2260,6 @@ flycheck-ledger
 flycheck-lilypond
 flycheck-liquidhs
 flycheck-mercury
-flycheck-mmark
 flycheck-mypy
 flycheck-nim
 flycheck-nimsuggest
@@ -2772,6 +2771,7 @@ grugru
 grunt
 gruvbox-theme
 gs-buf
+gs-fun
 gs-rrepo
 gscholar-bibtex
 gsettings
@@ -3021,6 +3021,7 @@ heroku
 heroku-theme
 hexo
 hexrgb
+hey
 hfst-mode
 hg-histedit
 hgignore-mode
@@ -3220,6 +3221,7 @@ igor-mode
 igv
 ii-mode
 ilist
+ilist-plus
 im-notification
 image-plus
 image-archive
@@ -3988,6 +3990,7 @@ math-symbol-lists
 math-symbols
 math-tex-convert
 mathjax
+mathjax-preview
 mathprog-ts-mode
 mathsheet
 matlab-mode
@@ -4011,6 +4014,7 @@ md-readme
 md-ts-mode
 md4rd
 mdired
+mdview
 media-progress
 media-thumbnail
 mediawiki
@@ -4026,6 +4030,7 @@ memory-usage
 mentor
 menu-bar-plus
 meow
+meow-ghostel
 meow-tree-sitter
 merlin
 merlin-eldoc
@@ -4628,6 +4633,7 @@ org-aws-iam-role
 org-b64
 org-babel-eval-in-repl
 org-beautify-theme
+org-better-agenda
 org-board
 org-bom
 org-bookmark-heading
@@ -4882,6 +4888,7 @@ org-workbench
 org-working-set
 org-xlatex
 org-zettelkasten
+org-zola
 org2blog
 org2ctex
 org2elcomment
@@ -7159,10 +7166,8 @@ zettelkasten
 zetz-mode
 zig-mode
 zig-ts-mode
-ziggy-mode
 zim-wiki-mode
 zimports
-zine-mode
 zk
 zk-luhmann
 zlc
