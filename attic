@@ -24,6 +24,7 @@ advogato
 after-save-commands
 ag
 agchat
+aider
 algorithms
 align-by-current-symbol
 align-let
@@ -1378,6 +1379,7 @@ nxhtml
 nz-holidays
 o-blog
 o-journal
+ob-aider
 ob-ammonite
 ob-clojure-literate
 ob-pygment

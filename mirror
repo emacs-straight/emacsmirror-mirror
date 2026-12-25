@@ -117,7 +117,6 @@ ahg
 ahk-mode
 ahungry-theme
 ai-code
-aider
 aidermacs
 aidev-mode
 aiken-mode
@@ -1589,6 +1588,7 @@ egg
 egg-timer
 egison-mode
 egit
+eglot-csharp
 eglot-inactive-regions
 eglot-jl
 eglot-luau
@@ -4451,7 +4451,6 @@ oauth2-request
 ob-acl2
 ob-ada-spark
 ob-agent-shell
-ob-aider
 ob-applescript
 ob-asymptote
 ob-async
@@ -4614,6 +4613,7 @@ org
 org-ac
 org-agenda-dock
 org-agenda-files-track
+org-agenda-notify
 org-agenda-property
 org-ai
 org-alert
@@ -6292,6 +6292,7 @@ supertag
 surround
 surveyor
 suscolors-theme
+sv-kalender
 sv-kalender-namnsdagar
 svelte-mode
 svg-aux
